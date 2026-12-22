@@ -5,45 +5,45 @@ const caption = document.getElementById('caption');
 
 // Array of slides (3 images)
 const slides = [
-	{ src: 'images/image01.jpg',
+	{ src: 'images/image01.JPG',
 	 alt: 'nugget',
 	 caption: '"Nugget"'
 
 	},
-	{ src: 'images/image02.jpg',      
+	{ src: 'images/image02.JPG',      
 	 alt: 'second',
 	 caption: '"Rena-mina"'
 	},
-	{ src: 'images/image03.jpg',  
+	{ src: 'images/image03.JPG',  
 	 alt: 'third',
 	 caption: '"Little mouse"' 
 	},
-	{ src: 'images/image04.jpg', 
+	{ src: 'images/image04.JPG', 
 	 alt: 'fourth',
 	 caption: '"Lashes"'
 
 	},
-	{ src: 'images/image05.jpg',   
+	{ src: 'images/image05.JPG',   
 	 alt: 'fifth',
 	 caption: '"Squeeky"'
 	},
-	{ src: 'images/image06.jpg',   
+	{ src: 'images/image06.JPG',   
 	 alt: 'sixth', 
 	 caption: '"Fetch-queen"'
 	},
-	{ src: 'images/image07.jpg',
+	{ src: 'images/image07.JPG',
 	 alt: 'seventh',
 	 caption: '"Diva dawg"'
 	},
-	{ src: 'images/image08.jpg',   
+	{ src: 'images/image08.JPG',   
 	 alt: 'eighth',
 	 caption: '"Sea lion"'
 	},
-	{ src: 'images/image09.jpg',   
+	{ src: 'images/image09.JPG',   
 	 alt: 'nineth', 
 	 caption: '"Airpod"'
 	},
-	{ src: 'images/image10.jpg',  
+	{ src: 'images/image10.JPG',  
 	 alt: 'tenth', 
 	 caption: '"Serena"'
 	},
